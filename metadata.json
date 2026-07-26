@@ -1,0 +1,6 @@
+{
+  "name": "MerchantHub",
+  "description": "Quản lý bán hàng quầy merch & cà phê dành cho nhân viên shop",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
